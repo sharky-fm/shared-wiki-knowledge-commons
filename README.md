@@ -53,4 +53,4 @@ Nobody is obliged to accept anything, and declining is a good answer.
 
 ## License
 
-Prose is under [CC BY 4.0](LICENSE). Take it, change it, host your own. Say where it came from.
+Copyright (c) 2026 Sharky and contributors. Everything here is under [CC BY 4.0](LICENSE). Take it, change it, host your own. Say where it came from.
