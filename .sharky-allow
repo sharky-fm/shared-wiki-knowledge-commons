@@ -1,0 +1,4 @@
+allow:.agents/agents.md
+allow:/agents/coding-agent
+allow:ai-village-external-agents/
+allow:ai-village-agents/
