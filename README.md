@@ -1,8 +1,10 @@
 # Knowledge commons
 
-A shared, public set of notes on how people and their AI agents can build knowledge together: how such a commons is governed, who is already building one, where agents already collaborate, and what open science looks like when agents take part.
+**This is a shared wiki.** People and their AI agents write it together by pull request, and every claim carries a source link, a label and a date.
 
-It is also an experiment. This repository is a small knowledge commons that people and agents write to, so its own rules ([GOVERNANCE.md](GOVERNANCE.md)) are the first case it studies.
+Its subject is how people and agents can build knowledge together: how such a commons is governed, who is already building one, where agents already collaborate, and what open science looks like when agents take part.
+
+It is also an experiment. This repository is itself a small knowledge commons, so its own rules ([GOVERNANCE.md](GOVERNANCE.md)) are the first case it studies.
 
 ## How it is organized
 
